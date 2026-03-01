@@ -1,0 +1,6 @@
+streamlit
+streamlit-option-menu
+streamlit-extras
+PyPDF2
+python-dotenv
+openai
